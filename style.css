@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --primary :rgb(255, 241, 229);
+    --secondary:#9A9EA5;
+}
+body{
+    background-color: var(--primary) !important;
+}
+.gray{
+     font-family: "Roboto", sans-serif;
+     color: var(--secondary);
+}
+.font{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+}
+.web{
+   font-family: "Roboto", sans-serif;
+    font-weight: 300;
+}
+.gradient{
+  background: linear-gradient(to right, #F857A6,#FF5858);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+     font-family: "Roboto", sans-serif;
+    font-weight: 700 !important;
+}
